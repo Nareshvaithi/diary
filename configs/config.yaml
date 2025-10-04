@@ -1,0 +1,10 @@
+# server 
+appName: "github.com/Nareshvaithi/diary"
+address: "0.0.0.0"
+port: "5050"
+logLevel: "debug"
+logFile: "app.log"
+
+# database
+uri: "mongodb://naresh:admin@localhost:27017/?authSource=admin"
+dbName: "transform"
